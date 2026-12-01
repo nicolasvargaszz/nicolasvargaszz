@@ -20,10 +20,14 @@ Capstone research at NTUST. An LLM orchestrator with subagents analyzes binaries
 
 `LLM agents` `MCP` `Ghidra` `Ollama` `LLM evaluation` `Python`
 
+<a href="https://github.com/nicolasvargaszz/agentic-malware-analysis-vs-obfuscation"><img src="https://raw.githubusercontent.com/nicolasvargaszz/agentic-malware-analysis-vs-obfuscation/main/docs/figures/f1_by_level_en.png" alt="F1 by obfuscation level" width="640"></a>
+
 ### [Autobots](https://github.com/nicolasvargaszz/autobots)
 WhatsApp lead-qualification agent for small businesses in Paraguay. A FastAPI + Redis service debounces fragmented messages, deduplicates webhook retries and forwards one payload to n8n, where an LLM (Azure OpenAI or Gemini, switchable by config) classifies intent, writes conversation memory to a Notion CRM and hands hot leads to a human over Telegram. Built for paying clients: a dead-letter queue with exponential backoff, out-of-band alerts that still fire when n8n is down, per-client latency metrics, a fail-closed admin API, and CI with lint and tests.
 
 `FastAPI` `Redis` `n8n` `Docker` `DigitalOcean` `agentic workflows`
+
+<a href="https://nicolasvargaszz.github.io/autobots/"><img src="https://raw.githubusercontent.com/nicolasvargaszz/autobots/main/docs/images/landing.jpg" alt="Autobots landing page" width="640"></a>
 
 ### [Uendi RAG](https://github.com/nicolasvargaszz/itti_academy)
 RAG proposal for the customer-service chatbot of a Paraguayan digital bank (itti academy GenAI program). It scrapes 561 help-center articles, indexes 597 chunks in ChromaDB with local sentence-transformers embeddings, and answers with Llama 3.1 on Groq, citing the source article.
@@ -36,7 +40,7 @@ TinyML gym coach for the NTUST Embedded Systems course. YOLOv8n-pose runs on a G
 `TinyML` `edge AI` `pose estimation` `Edge Impulse`
 
 ### Earlier ML work
-- [Demand forecasting](https://github.com/nicolasvargaszz/stock-MachineLearning): sales and stock forecasting for a Paraguayan textile company with Prophet, following CRISP-DM.
+- **Demand forecasting** for a Paraguayan textile company: sales and stock forecasts per product with Prophet, following CRISP-DM (client data, repository private).
 - [Leukemia classifier](https://github.com/nicolasvargaszz/acute-lymphoblastic-leukemia-classifier): Flask app that classifies acute lymphoblastic leukemia cell images into 4 subtypes.
 - [Spotify churn predictor](https://github.com/nicolasvargaszz/DataScience_finalproject): Dockerized pipeline that pulls my own Spotify data and predicts which songs leave my rotation.
 

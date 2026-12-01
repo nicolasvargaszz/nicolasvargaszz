@@ -1,12 +1,11 @@
-# Nicolás Vargas 👨‍💻
+# Nicolás Vargas
 
-**Machine Learning & AI Developer** · Computer Engineering 
+**AI engineer working on LLM agents, automation and the infrastructure that keeps them running.**
+Computer Engineering at UPTP (Paraguay), exchange student at NTUST in Taipei until July 2027.
 
-I build machine learning systems that make it to production — forecasting, computer vision, NLP — and I'm currently working on applied Generative AI: LLMs, RAG and agentic workflows.
+I have shipped Python to production since 2021. Right now I build two kinds of agent systems: ones that serve real small businesses over WhatsApp, and ones I stress-test until they break so I can measure why. My capstone research measures how an LLM agent that drives Ghidra through MCP falls apart under code obfuscation, and how to bring it back.
 
-[Portfolio](https://nicolasvargaszz.github.io/Cv-Page-English/) · [LinkedIn](https://www.linkedin.com/in/nicol%C3%A1s-vargas-41bb67253/) · [Blog](https://medium.com/@navo2104) · navo2104@gmail.com
-
----
+[LinkedIn](https://www.linkedin.com/in/nicol%C3%A1s-vargas-41bb67253/) · [Blog](https://medium.com/@navo2104) · navo2104@gmail.com
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nicolasvargaszz/nicolasvargaszz/output/pacman-contribution-graph-dark.svg">
@@ -14,68 +13,56 @@ I build machine learning systems that make it to production — forecasting, com
   <img alt="Pac-Man eating my GitHub contribution graph" src="https://raw.githubusercontent.com/nicolasvargaszz/nicolasvargaszz/output/pacman-contribution-graph.svg">
 </picture>
 
----
+## Featured work
 
-## What I'm working on
+### [Agentic malware analysis vs. obfuscation](https://github.com/nicolasvargaszz/agentic-malware-analysis-vs-obfuscation)
+Capstone research at NTUST. An LLM orchestrator with subagents analyzes binaries through Ghidra (headless or over MCP, behind an allow-list proxy) and has to cite evidence for every capability it claims. Across 2,858 measured runs, control-flow flattening drops a 7B model's F1 from 0.89 to 0.00. Our deobfuscation layer brings the same model back to 0.49, and a 14B or 32B model to 0.65. Once the layer is in, the 32B model stops beating the 14B one.
 
-- 🤖 **Applied GenAI** — building RAG pipelines with vector databases, and shipping LLM features with proper evaluation and observability.
-- 🇹🇼 **Next** — heading to Taiwan on an academic exchange, looking to work on real AI research and engineering.
+`LLM agents` `MCP` `Ghidra` `Ollama` `LLM evaluation` `Python`
 
----
+### [Autobots](https://github.com/nicolasvargaszz/autobots)
+WhatsApp lead-qualification agent for small businesses in Paraguay. A FastAPI + Redis service debounces fragmented messages, deduplicates webhook retries and forwards one payload to n8n, where an LLM (Azure OpenAI or Gemini, switchable by config) classifies intent, writes conversation memory to a Notion CRM and hands hot leads to a human over Telegram. Built for paying clients: a dead-letter queue with exponential backoff, out-of-band alerts that still fire when n8n is down, per-client latency metrics, a fail-closed admin API, and CI with lint and tests.
 
-## Featured Projects
+`FastAPI` `Redis` `n8n` `Docker` `DigitalOcean` `agentic workflows`
 
-### 🧬 [Acute Lymphoblastic Leukemia Classifier](https://github.com/nicolasvargaszz/acute-lymphoblastic-leukemia-classifier)
-Flask web app that classifies leukemia cell images into 4 subtypes using computer vision, aimed at supporting faster diagnostic screening.
+### [Uendi RAG](https://github.com/nicolasvargaszz/itti_academy)
+RAG proposal for the customer-service chatbot of a Paraguayan digital bank (itti academy GenAI program). It scrapes 561 help-center articles, indexes 597 chunks in ChromaDB with local sentence-transformers embeddings, and answers with Llama 3.1 on Groq, citing the source article.
 
-`Python` · `TensorFlow` · `scikit-image` · `Flask` · `Computer Vision`
+`RAG` `ChromaDB` `vector search` `Llama 3.1` `web scraping`
 
-### 📦 [Stock Machine Learning — Demand Forecasting](https://github.com/nicolasvargaszz/stock-MachineLearning)
-Inventory and demand forecasting for a Paraguayan fabric company. Built end-to-end following the CRISP-DM methodology, comparing time-series models to predict future sales and required stock.
+### [Gym Coach IA](https://github.com/nicolasvargaszz/Embedded-systems)
+TinyML gym coach for the NTUST Embedded Systems course. YOLOv8n-pose runs on a Grove Vision AI V2 camera, joint angles are turned into rep counts, and an Edge Impulse classifier recognizes the exercise.
 
-`Python` · `Prophet` · `Time Series` · `CRISP-DM`
+`TinyML` `edge AI` `pose estimation` `Edge Impulse`
 
-### 📊 [Datamining Forecasting](https://github.com/nicolasvargaszz/Datamining_Forecasting)
-Data mining studies for sales and stock prediction inside a company.
+### Earlier ML work
+- [Demand forecasting](https://github.com/nicolasvargaszz/stock-MachineLearning): sales and stock forecasting for a Paraguayan textile company with Prophet, following CRISP-DM.
+- [Leukemia classifier](https://github.com/nicolasvargaszz/acute-lymphoblastic-leukemia-classifier): Flask app that classifies acute lymphoblastic leukemia cell images into 4 subtypes.
+- [Spotify churn predictor](https://github.com/nicolasvargaszz/DataScience_finalproject): Dockerized pipeline that pulls my own Spotify data and predicts which songs leave my rotation.
 
-`Python` · `Data Mining` · `Forecasting`
+## Experience
 
----
+- **Data Analyst, People Analytics** (2021 to present). Automated recurring HR reports in Python and reconciled payroll and social-security data across systems.
+- **Data Scientist Intern** at CLT @ Banco Continental (3 months). ML models and analysis for one of Paraguay's largest private banks.
+- **Independent Data Science & ML thesis tutor** (Apr 2023 to Dec 2025). Mentored 15 university students through their ML theses, debugging their data pipelines and models.
+- **Data Analyst** at NEXTER S.A. (Nov 2022 to Jun 2023). Reporting and analysis with Python and BI tools.
 
-## Tech Stack
+## Stack
 
-**Languages** — Python · SQL · TypeScript · C++
-
-**ML & AI** — scikit-learn · PyTorch · TensorFlow · OpenCV · NLP & text classification · Prophet
-
-**Generative AI** — LLMs · RAG · vector databases · semantic retrieval · prompt engineering
-
-**Data** — Pandas · NumPy · Matplotlib · Seaborn · Plotly · Power BI · CRISP-DM
-
-**Web & Infra** — Next.js · Flask · Tailwind · MySQL · SQL Server · Azure Cognitive Services · Git · n8n
-
----
+**AI and LLMs:** LLM agents, MCP, RAG, ChromaDB, sentence-transformers, Ollama, Azure OpenAI, Gemini, prompt engineering, LLM evaluation
+**ML:** PyTorch, TensorFlow, scikit-learn, OpenCV, Prophet, TinyML
+**Backend and infra:** Python, FastAPI, Redis, n8n, Docker, DigitalOcean, Azure, GitHub Actions, Linux
+**Data:** SQL Server, MySQL, SQLite, Pandas, Power BI
+**Also:** C/C++, JavaScript, TypeScript
 
 ## Certifications
 
-- **GenAI Development Program** — itti (Grupo ueno), 2026 — LLM fundamentals, spec-driven development, RAG with vector databases, TypeScript/Next.js integration, production observability
-- **Data Science Course** — Penguin Academy, 2024
-- **Statistics for Data Science & Data Visualization** — MicroStrategy, 2022–2023
-- **Programming Bootcamp** — Penguin Academy, 2022
+- NVIDIA Deep Learning Institute: Building LLM Applications With Prompt Engineering (2026)
+- GenAI Development Program, itti (Grupo ueno), 2026: LLMs, RAG with vector databases, spec-driven development, observability
+- Data Science Course, Penguin Academy, 2024
+- Statistics for Data Science & Data Visualization, MicroStrategy, 2022
+- Programming Bootcamp, Penguin Academy, 2022
 
----
+**Languages:** Spanish and Guaraní (native), English (advanced), German (intermediate), Mandarin (basic)
 
-## 📈 Stats
-
-<a href="https://github.com/nicolasvargaszz">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nicolasvargaszz&show_icons=true&theme=vue-dark&hide_border=true&cache_seconds=86400" alt="GitHub Stats" />
-</a>
-<a href="https://github.com/nicolasvargaszz">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicolasvargaszz&layout=compact&theme=vue-dark&hide_border=true&cache_seconds=86400" alt="Top Languages" />
-</a>
-
----
-
-🌐 **Languages:** Spanish (native) · Guaraní (native) · English (advanced) · German (intermediate)
-
-*Open to collaboration, research and internship opportunities in AI and machine learning.*
+Open to AI engineering internships in Taiwan now, and to remote roles from July 2027.

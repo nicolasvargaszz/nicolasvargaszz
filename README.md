@@ -51,11 +51,11 @@ TinyML gym coach for the NTUST Embedded Systems course. YOLOv8n-pose runs on a G
 
 ## Stack
 
-**AI and LLMs:** LLM agents, MCP, RAG, ChromaDB, sentence-transformers, Ollama, Azure OpenAI, Gemini, prompt engineering, LLM evaluation
-**ML:** PyTorch, TensorFlow, scikit-learn, OpenCV, Prophet, TinyML
-**Backend and infra:** Python, FastAPI, Redis, n8n, Docker, DigitalOcean, Azure, GitHub Actions, Linux
-**Data:** SQL Server, MySQL, SQLite, Pandas, Power BI
-**Also:** C/C++, JavaScript, TypeScript
+- **AI and LLMs:** LLM agents, MCP, RAG, ChromaDB, sentence-transformers, Ollama, Azure OpenAI, Gemini, prompt engineering, LLM evaluation
+- **ML:** PyTorch, TensorFlow, scikit-learn, OpenCV, Prophet, TinyML
+- **Backend and infra:** Python, FastAPI, Redis, n8n, Docker, DigitalOcean, Azure, GitHub Actions, Linux
+- **Data:** SQL Server, MySQL, SQLite, Pandas, Power BI
+- **Also:** C/C++, JavaScript, TypeScript
 
 ## Certifications
 

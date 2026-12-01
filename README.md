@@ -27,8 +27,6 @@ WhatsApp lead-qualification agent for small businesses in Paraguay. A FastAPI + 
 
 `FastAPI` `Redis` `n8n` `Docker` `DigitalOcean` `agentic workflows`
 
-<a href="https://nicolasvargaszz.github.io/autobots/"><img src="https://raw.githubusercontent.com/nicolasvargaszz/autobots/main/docs/images/landing.jpg" alt="Autobots landing page" width="640"></a>
-
 ### [Uendi RAG](https://github.com/nicolasvargaszz/itti_academy)
 RAG proposal for the customer-service chatbot of a Paraguayan digital bank (itti academy GenAI program). It scrapes 561 help-center articles, indexes 597 chunks in ChromaDB with local sentence-transformers embeddings, and answers with Llama 3.1 on Groq, citing the source article.
 

@@ -39,7 +39,7 @@ TinyML gym coach: pose estimation on a Grove Vision AI V2 camera counts reps, an
 
 ## Experience
 
-- **Data Analyst, People Analytics** (2021 to present). Automated HR reports and processes; took AI automations to production.
+- **HR Data & Automation Assistant** (freelance, Oct 2021 to present). Automated HR reporting in Python; took AI automations to production.
 - **Data Scientist Intern** at CLT @ Banco Continental (3 months). ML models and analysis for one of Paraguay's largest private banks.
 - **Independent Data Science & ML thesis tutor** (Apr 2023 to present). Mentored 15 university students through ML theses.
 - **Data Analyst** at NEXTER S.A. (Nov 2022 to Jun 2023). Reporting and analysis with Python and BI tools.
